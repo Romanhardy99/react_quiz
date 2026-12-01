@@ -9,7 +9,7 @@
 
 .progress-bar-fill
 {
-    height:100px;
+    height:10px;
     border-radius:10px;
-    transition:width 5s ease-out;
+    transition:width .5s ease-out;
 }
